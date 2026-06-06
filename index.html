@@ -58,6 +58,22 @@
     }
     </script>
 
+    <!-- Event snippet for نقرة صادرة إلى الخارج 2 conversion page - كود التتبع الجديد (5a-hCN26g7ocEPS54sxD) -->
+    <script>
+    function gtag_report_conversion_outbound(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-18146172148/5a-hCN26g7ocEPS54sxD',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+
     <!-- Event snippet للتحويل القديم - انقر للاتصال -->
     <script>
     function gtag_report_conversion_old(url) {
@@ -76,7 +92,7 @@
     }
     </script>
 
-    <!-- Event snippet لانقر للاتصال - الكود الجديد المطلوب ID: AW-16770440481 -->
+    <!-- Event snippet لانقر للاتصال - الكود القديم ID: AW-16770440481 -->
     <script>
     function gtag_report_conversion(url) {
       var callback = function () {
@@ -757,11 +773,11 @@
         <h1>فني سيراميك الكويت | تركيب سيراميك ورخام - تكسير وتجديد بأعلى جودة</h1>
         <p>أفضل معلم سيراميك محترف في الكويت - تركيب سيراميك، رخام، تكسير أرضيات قديمة، تجديد الحمامات والمطابخ - دقة في الزوايا ولياسة - خدمة سريعة لجميع المناطق</p>
         <div class="hero-buttons">
-            <a href="tel:66068004" class="hero-btn secondary-btn" onclick="return gtag_report_conversion_new('tel:66068004')">
+            <a href="tel:66068004" class="hero-btn secondary-btn" onclick="return gtag_report_conversion_outbound('tel:66068004')">
                 <i class="fas fa-phone-volume"></i>
                 اتصل الآن للحجز
             </a>
-            <a href="https://wa.me/96566068004" class="hero-btn whatsapp-btn" target="_blank" onclick="return gtag_report_conversion_new('https://wa.me/96566068004')">
+            <a href="https://wa.me/96566068004" class="hero-btn whatsapp-btn" target="_blank" onclick="return gtag_report_conversion_outbound('https://wa.me/96566068004')">
                 <i class="fab fa-whatsapp"></i>
                 واتساب فوري
             </a>
@@ -878,7 +894,7 @@
         <div class="packages-grid">
             <div class="package-card">
                 <h3 class="package-title">باقة تركيب سيراميك أساسية</h3>
-                <div class="package-price">أسعار تبدأ من 2 د.ك للمتر</div>
+                <div class="package-price">أسعار تبدأ من 2.5 د.ك للمتر</div>
                 <ul class="package-features">
                     <li>تركيب سيراميك أرضيات وجدران</li>
                     <li>تسوية الأرضية بمونة اسمنتية</li>
@@ -886,7 +902,7 @@
                     <li>ضمان شهر على التركيب</li>
                     <li>سرعة في الإنجاز</li>
                 </ul>
-                <a href="tel:66068004" class="package-btn" onclick="return gtag_report_conversion_new('tel:66068004')">اطلب الخدمة</a>
+                <a href="tel:66068004" class="package-btn" onclick="return gtag_report_conversion_outbound('tel:66068004')">اطلب الخدمة</a>
             </div>
             <div class="package-card">
                 <h3 class="package-title">باقة تركيب رخام فاخر</h3>
@@ -898,7 +914,7 @@
                     <li>ضمان 6 أشهر</li>
                     <li>استشارة مجانية لاختيار الرخام</li>
                 </ul>
-                <a href="tel:66068004" class="package-btn" onclick="return gtag_report_conversion_new('tel:66068004')">طلب عرض سعر</a>
+                <a href="tel:66068004" class="package-btn" onclick="return gtag_report_conversion_outbound('tel:66068004')">طلب عرض سعر</a>
             </div>
             <div class="package-card">
                 <h3 class="package-title">الباقة الشاملة (تكسير + تركيب)</h3>
@@ -910,7 +926,7 @@
                     <li>ضمان سنة كاملة</li>
                     <li>معاينة فورية وتقييم مجاني</li>
                 </ul>
-                <a href="tel:66068004" class="package-btn" onclick="return gtag_report_conversion_new('tel:66068004')">احجز استشارة</a>
+                <a href="tel:66068004" class="package-btn" onclick="return gtag_report_conversion_outbound('tel:66068004')">احجز استشارة</a>
             </div>
         </div>
     </section>
@@ -955,7 +971,7 @@
                     <select id="spaceType" name="spaceType"><option value="">اختر النوع</option><option value="شقة">شقة</option><option value="فيلا">فيلا</option><option value="منزل">منزل</option><option value="محل / مطعم">محل / مطعم</option><option value="مكتب">مكتب</option></select>
                 </div>
                 <div class="form-group"><label for="message">تفاصيل الطلب (المساحة التقريبية، نوع السيراميك أو الرخام المرغوب)</label><textarea id="message" name="message" placeholder="اذكر المساحة بالمتر، نوع الأرضية المرغوبة إن أمكن، الحالة الحالية..."></textarea></div>
-                <button type="submit" class="submit-btn">اطلب معاينة واستشارة مجانية</button>
+                <button type="submit" class="submit-btn" onclick="return gtag_report_conversion_outbound()">اطلب معاينة واستشارة مجانية</button>
             </form>
         </div>
     </section>
@@ -971,10 +987,10 @@
     </div>
 
     <div class="floating-btns">
-        <a href="tel:66068004" class="floating-btn floating-secondary" onclick="return gtag_report_conversion_new('tel:66068004')">
+        <a href="tel:66068004" class="floating-btn floating-secondary" onclick="return gtag_report_conversion_outbound('tel:66068004')">
             <i class="fas fa-phone-volume"></i> اتصال فوري
         </a>
-        <a href="https://wa.me/96566068004" class="floating-btn floating-whatsapp" target="_blank" onclick="return gtag_report_conversion_new('https://wa.me/96566068004')">
+        <a href="https://wa.me/96566068004" class="floating-btn floating-whatsapp" target="_blank" onclick="return gtag_report_conversion_outbound('https://wa.me/96566068004')">
             <i class="fab fa-whatsapp"></i> واتساب
         </a>
     </div>
@@ -988,7 +1004,7 @@
     <script>
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            gtag_report_conversion_new();
+            gtag_report_conversion_outbound();
             alert('شكراً لتواصلكم مع خدمة فني السيراميك بالكويت! سنقوم بالاتصال بكم خلال أقرب وقت لتحديد موعد المعاينة المجانية وتقديم عرض سعر دقيق.');
             this.reset();
         });
